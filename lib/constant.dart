@@ -1,0 +1,1 @@
+const String KEndPointUrl = 'http://172.25.224.1/BilaadApp/app/api/';
